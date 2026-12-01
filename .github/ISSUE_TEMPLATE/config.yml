@@ -1,0 +1,7 @@
+# Every issue starts from a form, so it holds what is needed to act on it. A security problem is
+# never an issue: it goes privately, as SECURITY.md describes.
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem
+    url: https://github.com/Robertwlt03/.github/blob/main/SECURITY.md
+    about: Privately, never as a public issue.

@@ -1,0 +1,20 @@
+name: Suggest an idea
+description: A wish or an improvement
+labels: [enhancement]
+body:
+  - type: textarea
+    id: missing
+    attributes:
+      label: What would you like to be able to do?
+      description: The situation in which something is missing today.
+    validations:
+      required: true
+  - type: textarea
+    id: shape
+    attributes:
+      label: What could it look like?
+  - type: textarea
+    id: elsewhere
+    attributes:
+      label: Does something else already do it?
+      description: Another tool or project, and what you like about it.

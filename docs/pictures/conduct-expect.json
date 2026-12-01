@@ -1,0 +1,5 @@
+{"kind": "grid", "columns": 2, "items": [
+  {"glyph": "heart", "title": "Kind", "text": "We treat each other kindly and patiently, even when we disagree."},
+  {"glyph": "code", "title": "About the work", "text": "We criticize ideas and code, never people."},
+  {"glyph": "sprout", "title": "Welcoming", "text": "We help newcomers find their way."},
+  {"glyph": "lock", "title": "Private", "text": "We respect other people's privacy, in text and in screenshots."}]}

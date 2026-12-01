@@ -1,0 +1,5 @@
+{"kind": "flow", "items": [
+  {"glyph": "search", "title": "Issue", "text": "For anything bigger than a small fix, agree on the idea first."},
+  {"glyph": "tree", "title": "Branch", "text": "From main, named after the kind of change."},
+  {"glyph": "code", "title": "Commits", "text": "Small steps in Conventional Commits."},
+  {"glyph": "box", "title": "Pull request", "text": "CI green, then it is squashed into main."}]}

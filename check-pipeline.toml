@@ -1,0 +1,6 @@
+# The checks of the shared files, with check-pipeline; CI runs the same ones.
+name = ".github"
+steps = ["secrets", "security", "guides", "files", "english", "language", "commits"]
+
+[language]
+terms = ["robertwlt"]

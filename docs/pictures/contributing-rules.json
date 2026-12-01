@@ -1,0 +1,5 @@
+{"kind": "grid", "columns": 2, "items": [
+  {"glyph": "globe", "title": "English", "text": "Code, comments, docs and commits in American English."},
+  {"glyph": "shield", "title": "Checked", "text": "The repository's checks pass, and new logic comes with a test."},
+  {"glyph": "sprout", "title": "Lean", "text": "No new dependency without a reason the pull request names."},
+  {"glyph": "document", "title": "Noted", "text": "Anything a user notices gets a line in CHANGELOG.md."}]}
